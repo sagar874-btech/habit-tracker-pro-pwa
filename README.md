@@ -23,8 +23,8 @@ A modern Progressive Web App (PWA) for tracking daily habits with offline suppor
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/habit-tracker-pwa.git
-cd habit-tracker-pwa
+git clone https://github.com/sagar874-btech/habit-tracker-pro-pwa.git
+cd habit-tracker-pro-pwa
 ```
 
 2. Install dependencies
@@ -108,7 +108,7 @@ This project is licensed under the MIT License.
 
 ## Author
 
-Your Name - [@sagar874-btech](https://github.com/sagar874-btech)
+Sagar P - [@sagar874-btech](https://github.com/sagar874-btech)
 
 ## Acknowledgments
 
